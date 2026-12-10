@@ -1,17 +1,29 @@
-# study_tracker
+# StudyFlow
 
-A new Flutter project.
+A calm, offline-first syllabus checklist and study progress tracker built with Flutter for **Android**, **iOS**, and **Web**.
 
-## Getting Started
+**Live Web App:** https://studyflow-tracker-nu.vercel.app
 
-This project is a starting point for a Flutter application.
+## Features
+- **Offline Syllabus Tracking**: Bundled unit-wise and topic/subtopic checklists for **TOC**, **IWT**, **MIS**, and **ML** (`assets/syllabus/`).
+- **Calm Pastel UI**: Warm cream canvas (`#FAF8F4`), forest-teal accents (`#1B5E5A`), sunrise hero banners, and light/dark theme support.
+- **Mood Check-in & Quick Access**: Daily study mood selector with tips, plus one-tap continue studying and progress shortcuts.
+- **Explore & Search**: Search across subjects, units, and topics with pastel subject filter pills.
+- **Progress Analytics**: Overall completion ring, 7-day activity chart, subject-wise breakdown, and recently completed topics persisted locally via `shared_preferences`.
 
-A few resources to get you started if this is your first Flutter project:
+## Running Locally
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Building
+
+```bash
+# Android release APK
+flutter build apk --release
+
+# Web release
+flutter build web --release
+```
