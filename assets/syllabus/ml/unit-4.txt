@@ -1,0 +1,131 @@
+UNIT-IV: Ensemble Learning and Random Forest
+Topic-wise List
+
+1. Introduction to Ensemble Learning
+   * Meaning and Definition of Ensemble Learning
+   * Need and Importance of Ensemble Learning
+   * Working of Ensemble Learning
+   * Types of Ensemble Learning
+   * Advantages and Disadvantages of Ensemble Learning
+   * Applications of Ensemble Learning
+
+2. Basic Ensemble Techniques
+   * Max Voting
+   * Averaging
+   * Weighted Average
+   * Working of Basic Ensemble Techniques
+   * Difference Between Max Voting, Averaging and Weighted Average
+
+3. Voting Classifiers
+   * Introduction to Voting Classifiers
+   * Hard Voting
+   * Soft Voting
+   * Working of Voting Classifiers
+   * Advantages and Disadvantages
+   * Applications of Voting Classifiers
+
+4. Bagging and Pasting
+   * Introduction to Bagging and Pasting
+   * Meaning of Bagging
+   * Meaning of Pasting
+   * Working of Bagging and Pasting
+   * Bootstrap Sampling
+   * Difference Between Bagging and Pasting
+   * Advantages and Disadvantages
+   * Applications of Bagging and Pasting
+
+5. Out-of-Bag (OOB) Evaluation
+   * Introduction to Out-of-Bag Evaluation
+   * Meaning of OOB Evaluation
+   * OOB Samples
+   * Working of OOB Evaluation
+   * OOB Score
+   * Advantages and Limitations of OOB Evaluation
+
+6. Random Patches and Random Subspaces
+   * Introduction to Random Patches
+   * Meaning of Random Patches
+   * Introduction to Random Subspaces
+   * Meaning of Random Subspaces
+   * Working of Random Patches
+   * Working of Random Subspaces
+   * Difference Between Random Patches and Random Subspaces
+   * Applications of Random Patches and Random Subspaces
+
+7. Random Forest
+   * Introduction to Random Forest
+   * Meaning and Definition of Random Forest
+   * Structure of Random Forest
+   * Working of Random Forest Algorithm
+   * Bootstrap Sampling in Random Forest
+   * Feature Randomness
+   * Advantages and Disadvantages
+   * Applications of Random Forest
+
+8. Extra-Trees (Extremely Randomized Trees)
+   * Introduction to Extra-Trees
+   * Meaning and Definition of Extra-Trees
+   * Working of Extra-Trees Algorithm
+   * Random Feature Selection
+   * Random Split Selection
+   * Difference Between Random Forest and Extra-Trees
+   * Advantages and Disadvantages
+
+9. Feature Importance
+   * Introduction to Feature Importance
+   * Meaning of Feature Importance
+   * Feature Importance in Random Forest
+   * Mean Decrease in Impurity (MDI)
+   * Permutation Feature Importance
+   * Working of Feature Importance
+   * Applications of Feature Importance
+
+10. Boosting
+   * Introduction to Boosting
+   * Meaning and Definition of Boosting
+   * Working of Boosting Algorithm
+   * Sequential Learning
+   * Weak Learners and Strong Learners
+   * Types of Boosting
+   * Advantages and Disadvantages of Boosting
+   * Applications of Boosting
+
+11. AdaBoost (Adaptive Boosting)
+   * Introduction to AdaBoost
+   * Meaning and Definition of AdaBoost
+   * Working of AdaBoost Algorithm
+   * Sample Weight Assignment
+   * Error Calculation
+   * Weight Updating
+   * Final Prediction
+   * Advantages and Disadvantages
+   * Applications of AdaBoost
+
+12. Gradient Boosting
+   * Introduction to Gradient Boosting
+   * Meaning and Definition of Gradient Boosting
+   * Working of Gradient Boosting Algorithm
+   * Loss Function
+   * Residual Calculation
+   * Gradient Descent
+   * Learning Rate
+   * Advantages and Disadvantages
+   * Applications of Gradient Boosting
+
+13. Stacking (Stacked Generalization)
+   * Introduction to Stacking
+   * Meaning and Definition of Stacking
+   * Working of Stacking Algorithm
+   * Base Models
+   * Meta-Model
+   * Training of Meta-Learner
+   * Advantages and Disadvantages
+   * Applications of Stacking
+
+14. Comparison of Ensemble Learning Techniques
+   * Bagging vs Boosting
+   * Bagging vs Pasting
+   * Random Forest vs Extra-Trees
+   * AdaBoost vs Gradient Boosting
+   * Voting vs Stacking
+   * Comparison of Different Ensemble Techniques

@@ -1,0 +1,140 @@
+UNIT-I: INTRODUCTION TO MACHINE LEARNING
+=========================================
+
+TOPIC-WISE LIST
+---------------
+
+1. INTRODUCTION TO MACHINE LEARNING
+   - Meaning and Definition of Machine Learning
+   - Need and Importance of Machine Learning
+   - History and Evolution of Machine Learning
+   - Working of Machine Learning
+   - Applications of Machine Learning
+   - Advantages and Disadvantages of Machine Learning
+
+2. MACHINE LEARNING LIFE CYCLE
+   - Problem Definition
+   - Data Collection
+   - Data Preparation
+   - Data Cleaning
+   - Data Exploration
+   - Feature Engineering
+   - Model Selection
+   - Model Training
+   - Model Evaluation
+   - Model Deployment
+   - Model Monitoring
+
+3. TYPES OF MACHINE LEARNING
+   - Supervised Learning
+   - Unsupervised Learning
+   - Batch Learning
+   - Online Learning
+   - Instance-Based Learning
+   - Model-Based Learning
+   - Comparison of Different Types of Machine Learning
+
+4. SCOPE AND LIMITATIONS OF MACHINE LEARNING
+   - Scope of Machine Learning
+   - Applications of Machine Learning
+   - Opportunities in Machine Learning
+   - Limitations of Machine Learning
+   - Future Scope of Machine Learning
+
+5. CHALLENGES OF MACHINE LEARNING
+   - Insufficient Training Data
+   - Poor Quality Data
+   - Non-Representative Training Data
+   - Overfitting
+   - Underfitting
+   - Irrelevant Features
+   - Biased Data
+   - High Computational Cost
+   - Data Privacy and Security
+   - Model Interpretability
+
+6. DATA VISUALIZATION
+   - Introduction to Data Visualization
+   - Meaning and Importance of Data Visualization
+   - Types of Graphs and Charts
+   - Histogram
+   - Bar Chart
+   - Scatter Plot
+   - Line Graph
+   - Pie Chart
+   - Box Plot
+   - Heatmap
+
+7. HYPOTHESIS FUNCTION AND HYPOTHESIS TESTING
+   - Meaning of Hypothesis Function
+   - Hypothesis Function in Machine Learning
+   - Working of Hypothesis Function
+   - Introduction to Hypothesis Testing
+   - Null Hypothesis (H0)
+   - Alternative Hypothesis (H1)
+   - Significance Level
+   - P-value
+   - Type-I and Type-II Errors
+
+8. DATA PRE-PROCESSING
+   - Introduction to Data Pre-processing
+   - Need and Importance of Data Pre-processing
+   - Data Cleaning
+   - Handling Missing Values
+   - Handling Duplicate Data
+   - Handling Noisy Data
+   - Data Integration
+   - Data Transformation
+   - Data Reduction
+   - Feature Selection
+   - Feature Extraction
+   - Encoding Categorical Data
+
+9. DATA AUGMENTATION
+   - Meaning of Data Augmentation
+   - Need and Importance of Data Augmentation
+   - Techniques of Data Augmentation
+   - Image Augmentation
+   - Text Augmentation
+   - Audio Augmentation
+   - Rotation
+   - Flipping
+   - Cropping
+   - Scaling
+   - Translation
+   - Benefits of Data Augmentation
+
+10. NORMALIZING DATA SETS
+   - Meaning of Data Normalization
+   - Need and Importance of Normalization
+   - Feature Scaling
+   - Min-Max Normalization
+   - Z-Score Standardization
+   - Decimal Scaling
+   - Mean Normalization
+   - Benefits of Normalization
+   - Difference Between Normalization and Standardization
+
+11. BIAS-VARIANCE TRADEOFF
+   - Meaning of Bias
+   - Meaning of Variance
+   - High Bias
+   - Low Bias
+   - High Variance
+   - Low Variance
+   - Overfitting
+   - Underfitting
+   - Bias-Variance Tradeoff
+   - Relationship Between Bias and Variance
+   - Methods to Reduce Bias and Variance
+
+12. RELATIONSHIP BETWEEN AI, ML, DL AND DS
+   - Artificial Intelligence (AI)
+   - Machine Learning (ML)
+   - Deep Learning (DL)
+   - Data Science (DS)
+   - Meaning and Definitions of AI, ML, DL and DS
+   - Relationship Between AI and ML
+   - Relationship Between ML and DL
+   - Differences Between AI, ML, DL and DS
+   - Applications of AI, ML, DL and DS

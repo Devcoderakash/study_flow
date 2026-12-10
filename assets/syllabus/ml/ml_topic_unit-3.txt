@@ -1,0 +1,120 @@
+UNIT-III: Classification Algorithms
+Topic-wise List
+
+1. Introduction to Classification
+   * Meaning and Definition of Classification
+   * Need and Importance of Classification
+   * Working of Classification Algorithms
+   * Types of Classification
+   * Applications of Classification
+
+2. Logistic Regression
+   * Introduction to Logistic Regression
+   * Meaning and Definition of Logistic Regression
+   * Types of Logistic Regression
+   * Sigmoid Function
+   * Working of Logistic Regression
+   * Decision Boundary
+   * Advantages and Disadvantages
+   * Applications of Logistic Regression
+
+3. Decision Tree Classification
+   * Introduction to Decision Tree
+   * Meaning and Definition of Decision Tree
+   * Structure of Decision Tree
+   * Root Node, Decision Node and Leaf Node
+   * Working of Decision Tree Classification
+   * Splitting Criteria
+   * Entropy
+   * Information Gain
+   * Gini Index
+   * Advantages and Disadvantages
+   * Applications of Decision Tree
+
+4. Neural Network
+   * Introduction to Neural Networks
+   * Meaning and Definition of Neural Network
+   * Structure of Neural Network
+   * Input Layer
+   * Hidden Layer
+   * Output Layer
+   * Weights and Biases
+   * Activation Functions
+   * Working of Neural Network
+   * Advantages and Disadvantages
+   * Applications of Neural Networks
+
+5. K-Nearest Neighbors (K-NN)
+   * Introduction to K-NN Algorithm
+   * Meaning and Definition of K-NN
+   * Working of K-NN Algorithm
+   * Selection of K Value
+   * Distance Measures
+   * Euclidean Distance
+   * Manhattan Distance
+   * Advantages and Disadvantages
+   * Applications of K-NN
+
+6. Support Vector Machine (SVM)
+   * Introduction to Support Vector Machine
+   * Meaning and Definition of SVM
+   * Hyperplane
+   * Support Vectors
+   * Margin
+   * Linear SVM
+   * Non-Linear SVM
+   * Kernel Functions
+   * Working of SVM
+   * Advantages and Disadvantages
+   * Applications of SVM
+
+7. Naive Bayes Classification
+   * Introduction to Naive Bayes
+   * Meaning and Definition of Naive Bayes
+   * Bayes Theorem
+   * Conditional Probability
+   * Naive Bayes Assumption
+   * Working of Naive Bayes Algorithm
+   * Advantages and Disadvantages
+
+8. Types of Naive Bayes Classifiers
+   * Gaussian Naive Bayes
+   * Multinomial Naive Bayes
+   * Bernoulli Naive Bayes
+   * Working of Different Naive Bayes Classifiers
+   * Differences Between Gaussian, Multinomial and Bernoulli Naive Bayes
+   * Applications of Naive Bayes
+
+9. Performance Measures in Classification
+   * Introduction to Performance Measures
+   * Need and Importance of Performance Evaluation
+   * Confusion Matrix
+   * True Positive (TP)
+   * True Negative (TN)
+   * False Positive (FP)
+   * False Negative (FN)
+
+10. Classification Accuracy
+   * Meaning and Definition of Accuracy
+   * Accuracy Calculation
+   * Accuracy Formula
+   * Importance of Classification Accuracy
+
+11. Classification Report
+   * Meaning and Definition of Classification Report
+   * Precision
+   * Recall
+   * F1-Score
+   * Support
+   * Macro Average
+   * Weighted Average
+   * Micro Average
+   * Difference Between Precision and Recall
+   * Importance of Classification Report
+
+12. Comparison of Classification Algorithms
+   * Logistic Regression vs Decision Tree
+   * Decision Tree vs Random Forest
+   * K-NN vs SVM
+   * Naive Bayes vs Logistic Regression
+   * Comparison of Different Classification Algorithms

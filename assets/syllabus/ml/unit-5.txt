@@ -1,0 +1,117 @@
+UNIT-V: Dimensionality Reduction and Learning Theory
+Topic-wise List
+
+1. Introduction to Dimensionality Reduction
+   * Meaning and Definition of Dimensionality Reduction
+   * Need and Importance of Dimensionality Reduction
+   * Features and Dimensions
+   * Advantages and Disadvantages of Dimensionality Reduction
+   * Applications of Dimensionality Reduction
+
+2. Curse of Dimensionality
+   * Introduction to Curse of Dimensionality
+   * Meaning and Definition of Curse of Dimensionality
+   * Causes of Curse of Dimensionality
+   * Effects on Machine Learning Models
+   * Challenges of High-Dimensional Data
+   * Methods to Overcome the Curse of Dimensionality
+
+3. Main Approaches for Dimensionality Reduction
+   * Introduction to Dimensionality Reduction Approaches
+   * Projection
+   * Manifold Learning
+   * Working of Projection
+   * Working of Manifold Learning
+   * Difference Between Projection and Manifold Learning
+
+4. Principal Component Analysis (PCA)
+   * Introduction to PCA
+   * Meaning and Definition of PCA
+   * Need and Importance of PCA
+   * Working of PCA
+   * Covariance Matrix
+   * Eigenvalues and Eigenvectors
+   * Principal Components
+   * Preserving the Variance
+   * Projecting Down to d Dimensions
+   * Explained Variance Ratio
+   * Choosing the Right Number of Dimensions
+   * PCA for Compression
+   * Advantages and Disadvantages of PCA
+   * Applications of PCA
+
+5. Randomized PCA
+   * Introduction to Randomized PCA
+   * Meaning and Definition of Randomized PCA
+   * Working of Randomized PCA
+   * Random Matrix Projection
+   * Advantages and Disadvantages
+   * Applications of Randomized PCA
+
+6. Incremental PCA
+   * Introduction to Incremental PCA
+   * Meaning and Definition of Incremental PCA
+   * Working of Incremental PCA
+   * Batch Processing in Incremental PCA
+   * Difference Between PCA and Incremental PCA
+   * Advantages and Disadvantages
+   * Applications of Incremental PCA
+
+7. Kernel PCA
+   * Introduction to Kernel PCA
+   * Meaning and Definition of Kernel PCA
+   * Need and Importance of Kernel PCA
+   * Kernel Trick
+   * Working of Kernel PCA
+   * Types of Kernel Functions
+   * Linear Kernel
+   * Polynomial Kernel
+   * Gaussian RBF Kernel
+   * Sigmoid Kernel
+   * Selecting a Kernel
+   * Tuning Hyperparameters
+   * Advantages and Disadvantages of Kernel PCA
+   * Applications of Kernel PCA
+
+8. Learning Theory
+   * Introduction to Learning Theory
+   * Meaning and Definition of Learning Theory
+   * Importance of Learning Theory
+   * Types of Learning Models
+   * Generalization in Machine Learning
+   * Training Error and Testing Error
+   * Overfitting and Underfitting
+
+9. PAC Learning Model
+   * Introduction to PAC Learning
+   * Meaning and Definition of PAC Learning
+   * Probably Approximately Correct (PAC) Model
+   * PAC Learning Framework
+   * Accuracy Parameter (ε)
+   * Confidence Parameter (δ)
+   * Sample Complexity
+   * PAC Learnability
+   * Applications of PAC Learning
+
+10. VC Model (Vapnik-Chervonenkis Model)
+   * Introduction to VC Theory
+   * Meaning and Definition of VC Model
+   * VC Dimension
+   * Hypothesis Space
+   * Shattering
+   * Growth Function
+   * VC Dimension of Different Models
+   * Importance of VC Dimension
+   * Applications of VC Theory
+
+11. Comparison of Dimensionality Reduction Techniques
+   * PCA vs Kernel PCA
+   * PCA vs Randomized PCA
+   * PCA vs Incremental PCA
+   * Projection vs Manifold Learning
+   * Linear vs Non-Linear Dimensionality Reduction
+
+12. Comparison of Learning Models
+   * PAC Learning vs VC Theory
+   * Training Error vs Testing Error
+   * Empirical Risk vs Generalization Error

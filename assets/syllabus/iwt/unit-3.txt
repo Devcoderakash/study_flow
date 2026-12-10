@@ -1,0 +1,237 @@
+UNIT-III: Style Sheets, JavaScript and DHTML
+Topic-wise List
+==========================================
+
+1. Introduction to CSS
+----------------------
+* Meaning and Introduction to CSS
+* Need and Importance of CSS
+* Advantages of CSS
+* Types of CSS (Inline, Internal and External)
+* Basic Syntax and Structure of CSS
+* CSS Selectors
+* CSS Properties and Values
+* Adding CSS to HTML Documents
+
+2. CSS Backgrounds and Colours
+------------------------------
+* Background Colour Property
+* Background Image Property
+* Background Repeat
+* Background Position
+* Background Attachment
+* CSS Colour Values (RGB, HEX, HSL)
+* Background Shorthand Property
+
+3. Manipulating Texts Using CSS
+-------------------------------
+* Text Colour
+* Text Alignment
+* Text Decoration
+* Text Transformation
+* Text Indentation
+* Letter and Word Spacing
+* Line Height
+* Text Shadow
+
+4. CSS Fonts
+------------
+* Font Family
+* Font Size
+* Font Style
+* Font Weight
+* Font Variant
+* Web Fonts
+* Font Shorthand Property
+
+5. CSS Borders and Boxes
+------------------------
+* CSS Border Properties
+* Border Styles, Width and Colours
+* Border Radius
+* CSS Box Model
+* Content, Padding, Border and Margin
+* Box Sizing
+* Box Shadow
+
+6. CSS Margins and Padding
+--------------------------
+* Introduction to Margins
+* Margin Properties
+* Introduction to Padding
+* Padding Properties
+* Difference Between Margin and Padding
+* Margin Collapse
+
+7. CSS Lists
+------------
+* Styling Ordered and Unordered Lists
+* List Style Type
+* List Style Image
+* List Style Position
+* List Style Shorthand Property
+
+8. CSS Positioning
+------------------
+* Static Positioning
+* Relative Positioning
+* Absolute Positioning
+* Fixed Positioning
+* Sticky Positioning
+* Z-Index Property
+* Float and Clear Properties
+* Display and Visibility Properties
+* Overflow Property
+
+9. CSS2
+-------
+* Introduction to CSS2
+* Features of CSS2
+* Selectors and Pseudo-Classes
+* Positioning and Layout
+* Media Types
+* Difference Between CSS and CSS2
+
+10. CSS3
+--------
+* Introduction to CSS3
+* Features of CSS3
+* Rounded Corners
+* Box Shadow and Text Shadow
+* Gradients
+* Transitions
+* Transformations
+* Animations
+* Media Queries
+* Flexbox and Grid Layout
+* Responsive Web Design
+
+11. Client-Side Scripting with JavaScript
+-----------------------------------------
+* Introduction to Client-Side Scripting
+* Need and Importance of JavaScript
+* Features of JavaScript
+* JavaScript Integration with HTML
+* Client-Side vs Server-Side Scripting
+
+12. JavaScript Variables and Data Types
+---------------------------------------
+* Declaring Variables (var, let and const)
+* Data Types
+* Operators and Expressions
+* Type Conversion
+* Scope of Variables
+* Constants
+
+13. JavaScript Functions
+------------------------
+* Introduction to Functions
+* Function Declaration and Function Expression
+* Function Parameters and Arguments
+* Return Statement
+* Anonymous Functions
+* Arrow Functions
+* Scope and Lifetime of Variables
+
+14. JavaScript Conditions
+-------------------------
+* if Statement
+* if-else Statement
+* else-if Ladder
+* Nested if Statements
+* Switch Statement
+* Conditional (Ternary) Operator
+
+15. JavaScript Loops and Repetition
+-----------------------------------
+* for Loop
+* while Loop
+* do-while Loop
+* for-in Loop
+* for-of Loop
+* Break and Continue Statements
+* Nested Loops
+
+16. JavaScript Pop-up Boxes
+---------------------------
+* Alert Box
+* Confirm Box
+* Prompt Box
+* Working and Applications of Pop-up Boxes
+
+17. Advanced JavaScript: Objects
+--------------------------------
+* Introduction to JavaScript Objects
+* Object Properties and Methods
+* Creating and Accessing Objects
+* Object Constructors
+* Prototypes
+* Inheritance
+* JavaScript Built-in Objects
+* User-Defined Objects
+
+18. JavaScript Own Objects
+--------------------------
+* Creating User-Defined Objects
+* Object Literals
+* Constructor Functions
+* Adding and Modifying Properties
+* Object Methods
+* Accessing Object Members
+
+19. DOM and Web Browser Environment
+-----------------------------------
+* Introduction to Document Object Model (DOM)
+* DOM Tree Structure
+* DOM Nodes and Elements
+* Types of DOM
+* Browser Object Model (BOM)
+* Window, Document and Navigator Objects
+* DOM vs BOM
+
+20. DOM Manipulation
+--------------------
+* Selecting HTML Elements
+* getElementById()
+* getElementsByClassName()
+* getElementsByTagName()
+* querySelector() and querySelectorAll()
+* Changing HTML Content
+* Changing CSS Styles
+* Creating and Removing Elements
+* Adding and Removing Attributes
+* Event Handling Using DOM
+
+21. Forms and Validations
+-------------------------
+* Introduction to Form Validation
+* Client-Side Form Validation
+* Required Field Validation
+* Email and Password Validation
+* Number and Length Validation
+* JavaScript Validation Methods
+* Regular Expressions in Form Validation
+* HTML5 Form Validation
+
+22. Dynamic HTML (DHTML)
+------------------------
+* Introduction to DHTML
+* Features and Applications of DHTML
+* Components of DHTML
+* Combining HTML, CSS and JavaScript
+* Difference Between HTML and DHTML
+* Dynamic Content and Styling
+* Advantages and Limitations of DHTML
+
+23. Events and Buttons
+----------------------
+* Introduction to JavaScript Events
+* Mouse Events
+* Keyboard Events
+* Form Events
+* Window Events
+* Event Handlers
+* Event Listeners
+* Creating Interactive Buttons
+* onclick, ondblclick and onmouseover
+* Event Propagation (Bubbling and Capturing)

@@ -1,0 +1,113 @@
+UNIT-V: PHP and MySQL
+Topic-wise List
+==========================================
+
+1. Introduction to PHP and MySQL
+--------------------------------
+* Introduction to PHP and MySQL
+* Features and Applications of MySQL
+* PHP-MySQL Connectivity
+* Working of PHP with MySQL
+* Database Connectivity Architecture
+
+2. Basic MySQL Commands with PHP
+--------------------------------
+* Introduction to MySQL Commands
+* DDL, DML and DQL Commands
+* MySQL Commands Using PHP
+* Executing SQL Queries Through PHP
+* MySQLi and PDO Introduction
+
+3. Connecting PHP to MySQL Server
+---------------------------------
+* Establishing Database Connection
+* MySQL Server Connection
+* Connection Parameters (Host, Username, Password)
+* PHP MySQL Connection Functions
+* Closing Database Connection
+* Connection Examples
+
+4. Creating and Managing Databases
+----------------------------------
+* Creating a Database
+* Selecting a Database
+* Listing Databases
+* Showing Database Information
+* Deleting a Database
+* Database Management Commands
+
+5. Creating and Managing Tables
+-------------------------------
+* Creating a Table
+* Defining Columns and Data Types
+* Primary Key and Foreign Key
+* Constraints (NOT NULL, UNIQUE, DEFAULT)
+* Listing Table Names
+* Describing Table Structure
+* Altering Tables
+* Adding and Modifying Columns
+* Renaming and Dropping Tables
+
+6. Inserting and Managing Data
+------------------------------
+* Inserting Data into Tables
+* INSERT Command
+* Inserting Multiple Records
+* Retrieving Data Using SELECT
+* Updating Records Using UPDATE
+* Deleting Records Using DELETE
+* Deleting All Records Using TRUNCATE
+* Examples Using PHP
+
+7. MySQL Queries
+----------------
+* Basic SQL Queries
+* SELECT Queries
+* WHERE Clause
+* ORDER BY Clause
+* GROUP BY Clause
+* HAVING Clause
+* DISTINCT Keyword
+* Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)
+* SQL Joins
+* Subqueries
+* Executing Queries Using PHP
+
+8. PHPMyAdmin
+-------------
+* Introduction to PHPMyAdmin
+* Features and Uses of PHPMyAdmin
+* Database Creation Using PHPMyAdmin
+* Table Creation and Modification
+* Inserting, Updating and Deleting Records
+* Importing and Exporting Databases
+* Executing SQL Queries
+* Advantages and Limitations
+
+9. Database Error Handling
+--------------------------
+* Introduction to Database Error Handling
+* Types of Database Errors
+* Connection Errors
+* Query Execution Errors
+* Error Reporting in PHP
+* MySQL Error Handling Functions
+* Exception Handling
+* Try-Catch Mechanism
+* Preventing SQL Injection
+* Prepared Statements
+
+10. Web-Based Application Development (Case Study)
+--------------------------------------------------
+* Introduction to Web-Based Applications
+* Planning and Requirement Analysis
+* Designing Application Architecture
+* Frontend and Backend Development
+* Database Design and Connectivity
+* User Registration and Login System
+* CRUD Operations (Create, Read, Update, Delete)
+* Form Processing and Validation
+* Session and Cookie Management
+* Testing and Debugging
+* Deployment and Maintenance
+* Security in Web-Based Applications

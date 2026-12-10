@@ -1,0 +1,238 @@
+UNIT-II: HTML, Web Sockets and Client-Side Programming
+Topic-wise List
+==========================================
+
+1. Basics of HTML
+-----------------
+* Introduction to HTML
+* History and Evolution of HTML
+* Structure of an HTML Document
+* HTML Tags and Elements
+* HTML Attributes
+* Head and Body Sections
+* Block-Level and Inline Elements
+
+2. HTML Formatting and Fonts
+----------------------------
+* Text Formatting Tags
+* Heading and Paragraph Tags
+* Bold, Italic and Underline
+* Font Tag and Its Attributes
+* Superscript and Subscript
+* Line Break and Horizontal Rule
+
+3. HTML Comments and Colours
+----------------------------
+* HTML Comments
+* Syntax of HTML Comments
+* HTML Colour Names
+* RGB and Hexadecimal Colour Codes
+* Background and Text Colours
+
+4. Hyperlinks in HTML
+---------------------
+* Introduction to Hyperlinks
+* Anchor Tag
+* Internal and External Links
+* Email Links
+* Image Links
+* Target Attribute
+
+5. Lists in HTML
+----------------
+* Ordered Lists
+* Unordered Lists
+* Description Lists
+* Nested Lists
+* List Attributes
+
+6. Tables in HTML
+-----------------
+* Creating Tables
+* Table, TR, TH and TD Tags
+* Table Head, Body and Footer
+* Cell Padding and Cell Spacing
+* Rowspan and Colspan
+* Table Borders and Alignment
+
+7. Images in HTML
+-----------------
+* Inserting Images
+* Image Tag and Its Attributes
+* Image Height and Width
+* Alternative Text (Alt Attribute)
+* Image Alignment
+* Image as a Hyperlink
+
+8. HTML Forms
+-------------
+* Introduction to HTML Forms
+* Form Tag and Its Attributes
+* Input Types
+* Text Fields and Password Fields
+* Radio Buttons and Checkboxes
+* Submit and Reset Buttons
+* Dropdown Lists and Text Areas
+* GET and POST Methods
+* Form Validation
+
+9. XHTML
+--------
+* Introduction to XHTML
+* Features and Characteristics of XHTML
+* Rules of XHTML
+* Difference Between HTML and XHTML
+* XHTML Document Structure
+
+10. Meta Tags
+-------------
+* Introduction to Meta Tags
+* Meta Tag Attributes
+* Character Encoding
+* Description and Keywords
+* Viewport Meta Tag
+* Importance of Meta Tags in SEO
+
+11. Character Entities
+----------------------
+* Introduction to Character Entities
+* Named Character Entities
+* Numeric Character Entities
+* Special Characters
+* Common HTML Entities
+
+12. Frames and Framesets
+------------------------
+* Introduction to Frames
+* Frame and Frameset Tags
+* Rows and Columns in Framesets
+* Frame Attributes
+* Iframe Tag
+* Advantages and Limitations of Frames
+
+13. Browser Architecture and Website Structure
+----------------------------------------------
+* Introduction to Browser Architecture
+* Components of Browser Architecture
+* Rendering Engine
+* JavaScript Engine
+* Browser User Interface
+* Website Structure and Hierarchy
+* Types of Website Structures
+
+14. Web Sockets
+---------------
+* Introduction to Web Sockets
+* Working of Web Sockets
+* WebSocket Protocol
+* WebSocket Handshake
+* Features of Web Sockets
+* Full-Duplex Communication
+* Applications of Web Sockets
+* Difference Between HTTP and WebSocket
+
+15. Overview and Features of HTML5
+----------------------------------
+* Introduction to HTML5
+* Features of HTML5
+* Semantic Elements
+* Audio and Video Elements
+* Canvas and SVG
+* HTML5 Form Controls
+* Local Storage and Session Storage
+* Geolocation API
+* HTML5 APIs
+
+16. MIME Types and Content Encoding
+-----------------------------------
+* Introduction to MIME Types
+* Structure of MIME Types
+* Types of MIME Content
+* Content-Type Header
+* Content Encoding
+* Common MIME Types
+* Role of MIME in Web Communication
+
+17. Session Tracking and Cookies
+--------------------------------
+* Introduction to Session Tracking
+* Need for Session Tracking
+* HTTP as a Stateless Protocol
+* Cookies and Their Types
+* Creating and Managing Cookies
+* Session Management
+* URL Rewriting
+* Hidden Form Fields
+* Difference Between Cookies and Sessions
+
+18. Working of a Web Browser
+----------------------------
+* Steps Involved in Browser Working
+* DNS Lookup
+* Establishing Server Connection
+* Sending HTTP Requests
+* Receiving HTTP Responses
+* HTML Parsing and DOM Creation
+* CSS Parsing and CSSOM Creation
+* Rendering and Displaying Web Pages
+
+19. Browser Plugins
+-------------------
+* Introduction to Browser Plugins
+* Working of Browser Plugins
+* Types of Browser Plugins
+* Examples and Applications
+* Advantages and Limitations
+
+20. Search Engines
+------------------
+* Introduction to Search Engines
+* Working of Search Engines
+* Crawling, Indexing and Ranking
+* Search Engine Algorithms
+* Search Engine Optimization (SEO)
+* Examples of Search Engines
+
+21. Client-Side Programming
+---------------------------
+* Introduction to Client-Side Programming
+* Client-Side vs Server-Side Programming
+* Role of JavaScript in Web Development
+* Advantages and Limitations
+
+22. JavaScript
+--------------
+* Introduction to JavaScript
+* Features of JavaScript
+* Variables and Data Types
+* Operators and Expressions
+* Conditional Statements
+* Loops
+* Functions
+* Arrays and Objects
+* Events and Event Handling
+* DOM Manipulation
+* Form Validation
+* JavaScript in HTML
+
+23. JavaScript Regular Expressions
+----------------------------------
+* Introduction to Regular Expressions
+* Syntax and Patterns
+* Special Characters and Metacharacters
+* Character Classes
+* Quantifiers
+* Modifiers and Flags
+* String Matching and Searching
+* Pattern Validation
+* JavaScript RegExp Methods (test(), exec(), match(), replace())
+
+24. Web Servers
+---------------
+* Introduction to Web Servers
+* Working of Web Servers
+* Types of Web Servers
+* HTTP Request Handling
+* Static and Dynamic Web Servers
+* Web Server Architecture
+* Examples of Web Servers

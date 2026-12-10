@@ -1,0 +1,82 @@
+UNIT-IV: Information System Applications
+Topic-wise List
+
+1. Introduction to Information System Applications
+   * Meaning and Importance of Information System Applications
+   * Types of Business Applications
+   * Role of Information Systems in Business
+
+2. Business Applications
+   * Applications of Information Systems in Business
+   * Functional Areas of Business (Finance, Marketing, HR, Production)
+   * Operational and Strategic Business Applications
+
+3. Decision Support Systems (DSS)
+   * Meaning and Objectives of DSS
+   * Characteristics of DSS
+   * Components of DSS
+   * Types of DSS
+   * Problem Analysis vs Decision Making
+   * Decision-Making Process
+   * Applications of DSS in Enterprises
+   * Advantages and Limitations of DSS
+
+4. Knowledge Management System (KMS)
+   * Meaning and Objectives of KMS
+   * Knowledge Management Process
+   * Knowledge Creation, Storage, Sharing and Application
+   * Types of Knowledge (Tacit and Explicit)
+   * Components and Applications of KMS
+
+5. Knowledge-Based Expert System
+   * Meaning and Characteristics
+   * Components of Expert Systems
+   * Knowledge Base
+   * Inference Engine
+   * User Interface
+   * Working of Expert Systems
+   * Applications, Advantages and Limitations
+
+6. Enterprise Model System
+   * Meaning and Concept of Enterprise Model
+   * Types of Enterprise Models
+   * Enterprise Modelling Process
+   * Role of Enterprise Models in Business
+
+7. E-Business
+   * Meaning and Characteristics of E-Business
+   * Types of E-Business Models
+   * Applications and Benefits of E-Business
+   * E-Business Infrastructure
+
+8. Enterprise Resource Planning (ERP) Systems
+   * Meaning and Objectives of ERP
+   * Characteristics and Features of ERP
+   * Components and Modules of ERP
+   * ERP Architecture
+   * ERP Implementation Process
+   * Advantages and Challenges of ERP
+
+9. E-Commerce
+   * Meaning and Characteristics of E-Commerce
+   * Types of E-Commerce (B2B, B2C, C2C, C2B)
+   * E-Commerce Business Models
+   * E-Commerce Process
+   * Advantages and Limitations
+   * E-Commerce Security and Payment Systems
+
+10. E-Communication
+   * Meaning and Importance of E-Communication
+   * Types of Electronic Communication
+   * Email, Video Conferencing and Instant Messaging
+   * Business Communication Tools
+   * Advantages and Limitations of E-Communication
+
+11. Business Process Reengineering (BPR)
+   * Meaning and Objectives of BPR
+   * Characteristics and Principles of BPR
+   * Need for Business Process Reengineering
+   * Steps Involved in BPR
+   * Role of Information Technology in BPR
+   * Advantages and Challenges of BPR
+   * Difference Between BPR and Continuous Improvement

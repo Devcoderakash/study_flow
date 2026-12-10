@@ -1,0 +1,94 @@
+UNIT-I: Introduction to Automata Theory
+Topic-wise List
+
+1. Review of Sets
+   * Definition and Representation of Sets
+   * Types of Sets
+   * Subsets and Supersets
+   * Power Set
+   * Universal Set and Empty Set
+   * Union, Intersection and Difference of Sets
+   * Complement of a Set
+   * Cartesian Product of Sets
+   * Properties and Laws of Sets
+
+2. Mathematical Formal Proofs
+   * Introduction to Mathematical Proofs
+   * Direct Proof
+   * Proof by Induction
+   * Principle of Mathematical Induction
+   * Steps of Mathematical Induction (Base Case, Inductive Hypothesis, Inductive Step)
+   * Proof by Contradiction
+   * Proof by Contrapositive
+
+3. Introduction to Languages, Grammars and Automata
+   * Basic Concepts of Automata Theory
+   * Definition of Alphabet
+   * Definition of Symbols and Strings
+   * Empty String (ε)
+   * Length of a String
+   * Concatenation of Strings
+   * Kleene Star and Positive Closure
+   * Definition of Language
+   * Types of Languages
+   * Definition of Grammar
+   * Components of Grammar
+   * Representation of Languages and Grammars
+
+4. Types of Automata
+   * Introduction to Automata
+   * Finite Automata (FA)
+   * Deterministic Finite Automata (DFA)
+   * Nondeterministic Finite Automata (NFA)
+   * NFA with ε-Transitions
+   * Difference Between DFA and NFA
+   * Applications of Finite Automata
+
+5. Finite Automata as a Language Acceptor and Translator
+   * Finite Automata as a Language Acceptor
+   * Language Acceptance by Finite Automata
+   * Transition Function
+   * Transition Diagram
+   * Transition Table
+   * Initial and Final States
+   * Finite Automata as a Translator
+   * Working of Finite Automata
+
+6. Moore Machines
+   * Introduction to Moore Machines
+   * Definition and Components
+   * State Diagram and Transition Table
+   * Output Function
+   * Working of Moore Machine
+   * Examples of Moore Machines
+
+7. Mealy Machines
+   * Introduction to Mealy Machines
+   * Definition and Components
+   * State Diagram and Transition Table
+   * Output Function
+   * Working of Mealy Machine
+   * Examples of Mealy Machines
+
+8. Composite Machines
+   * Introduction to Composite Machines
+   * Concept of Machine Composition
+   * Cascading of Machines
+   * Construction of Composite Machines
+   * Applications of Composite Machines
+
+9. Conversion of Mealy Machine to Moore Machine
+   * Rules for Mealy to Moore Conversion
+   * Step-by-Step Conversion
+   * State Splitting
+   * Construction of State Diagram
+   * Construction of Transition Table
+   * Examples and Problems
+
+10. Conversion of Moore Machine to Mealy Machine
+   * Rules for Moore to Mealy Conversion
+   * Step-by-Step Conversion
+   * Output Assignment on Transitions
+   * Construction of State Diagram
+   * Construction of Transition Table
+   * Examples and Problems

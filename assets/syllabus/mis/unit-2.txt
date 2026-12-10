@@ -1,0 +1,106 @@
+UNIT-II: Resources and Components of Information Systems
+Topic-wise List
+
+1. Resources and Components of Information Systems
+   * Meaning and Definition of Information Systems
+   * Characteristics of Information Systems
+   * Resources of Information Systems
+   * People Resources
+   * Hardware Resources
+   * Software Resources
+   * Data Resources
+   * Network Resources
+   * Components of Information Systems
+   * Functions of Information Systems
+   * Role of Information Systems in Organizations
+
+2. Managing Information Resources in an Organization
+   * Meaning of Information Resource Management
+   * Need and Importance of Information Resource Management
+   * Management of Hardware Resources
+   * Management of Software Resources
+   * Management of Data Resources
+   * Management of Network Resources
+   * Management of Human Resources
+   * Information Resource Planning
+   * Information Resource Security
+   * Challenges in Managing Information Resources
+
+3. IT Infrastructure
+   * Meaning and Definition of IT Infrastructure
+   * Components of IT Infrastructure
+   * Hardware Infrastructure
+   * Software Infrastructure
+   * Network Infrastructure
+   * Database Infrastructure
+   * Data Center and Cloud Infrastructure
+   * IT Infrastructure Management
+   * Types of IT Infrastructure
+   * Importance and Advantages of IT Infrastructure
+   * Challenges of IT Infrastructure
+
+4. Upcoming Technologies
+   * Introduction to Emerging Technologies
+   * Artificial Intelligence (AI)
+   * Machine Learning (ML)
+   * Cloud Computing
+   * Internet of Things (IoT)
+   * Big Data Analytics
+   * Blockchain Technology
+   * Internet of Everything (IoE)
+   * Virtual Reality (VR)
+   * Augmented Reality (AR)
+   * Cybersecurity
+   * Applications of Emerging Technologies in Business
+
+5. Integration and Automation of Business Functions
+   * Meaning and Definition of Business Integration
+   * Meaning and Definition of Business Automation
+   * Need and Importance of Business Integration
+   * Integration of Business Functions
+   * Marketing Integration
+   * Finance and Accounting Integration
+   * Human Resource Integration
+   * Production Integration
+   * Inventory Integration
+   * Enterprise Resource Planning (ERP)
+   * Customer Relationship Management (CRM)
+   * Supply Chain Management (SCM)
+   * Business Process Automation
+   * Advantages and Challenges of Business Integration and Automation
+
+6. Developing Business Models
+   * Meaning and Definition of Business Model
+   * Characteristics of a Business Model
+   * Components of a Business Model
+   * Types of Business Models
+   * B2B (Business to Business)
+   * B2C (Business to Consumer)
+   * C2C (Consumer to Consumer)
+   * C2B (Consumer to Business)
+   * E-Commerce Business Models
+   * Revenue Models
+   * Business Model Development Process
+   * Business Model Innovation
+   * Role of Information Systems in Developing Business Models
+
+7. Fundamentals of Data Processing
+   * Meaning and Definition of Data Processing
+   * Need and Importance of Data Processing
+   * Characteristics of Data Processing
+   * Data Processing Cycle
+   * Data Collection
+   * Data Input
+   * Data Processing
+   * Data Storage
+   * Data Output
+   * Data Distribution
+   * Types of Data Processing
+   * Manual Data Processing
+   * Mechanical Data Processing
+   * Electronic Data Processing (EDP)
+   * Batch Processing
+   * Online Processing
+   * Real-Time Processing
+   * Advantages and Limitations of Data Processing
+   * Applications of Data Processing

@@ -1,0 +1,124 @@
+UNIT-I: Introduction to WWW and Web Design
+Topic-wise List
+==========================================
+
+1. Introduction to World Wide Web (WWW)
+---------------------------------------
+* Meaning and Concept of WWW
+* Introduction to Internet
+* Difference Between Internet and WWW
+* Working of WWW
+* Web Pages and Websites
+* URL (Uniform Resource Locator)
+* Web Browsing and Web Navigation
+
+2. HTTP Protocol
+----------------
+* Introduction to HTTP
+* Working of HTTP Protocol
+* HTTP Request and Response
+* HTTP Request Header
+* HTTP Response Header
+* HTTP Methods (GET, POST, PUT, DELETE, PATCH, HEAD)
+* HTTP Status Codes
+* Difference Between HTTP and HTTPS
+
+3. Web Browsers and Web Servers
+-------------------------------
+* Introduction to Web Browsers
+* Features and Functions of Web Browsers
+* Examples of Web Browsers
+* Introduction to Web Servers
+* Working of Web Servers
+* Types of Web Servers
+* Examples of Web Servers
+* Difference Between Web Browser and Web Server
+
+4. Features of Web 2.0
+----------------------
+* Introduction to Web 2.0
+* Characteristics of Web 2.0
+* User-Generated Content
+* Social Networking
+* Blogs and Wikis
+* Collaboration and Content Sharing
+* Rich User Interfaces
+* Difference Between Web 1.0 and Web 2.0
+
+5. Concepts of Effective Web Design
+-----------------------------------
+* Introduction to Web Design
+* Principles of Effective Web Design
+* Website Design Goals
+* Visual Hierarchy
+* Consistency and Simplicity
+* Typography and Colour Selection
+* Responsive and Accessible Web Design
+
+6. Web Design Issues
+--------------------
+* Browser Compatibility
+* Bandwidth Limitations
+* Browser Cache
+* Display Resolution
+* Screen Size and Device Compatibility
+* Website Loading Speed
+* Cross-Browser Testing
+
+7. Look and Feel of a Website
+-----------------------------
+* Meaning of Look and Feel
+* Website Appearance and Visual Identity
+* Colour Schemes and Typography
+* Images, Graphics and Icons
+* Consistency in Website Design
+* User Experience (UX)
+
+8. Page Layout and Linking
+--------------------------
+* Introduction to Web Page Layout
+* Types of Page Layouts
+* Header, Footer and Sidebar
+* Content Arrangement
+* Internal Linking
+* External Linking
+* Hyperlinks and Anchor Tags
+* Importance of Linking in Websites
+
+9. User-Centric Design
+----------------------
+* Meaning and Importance of User-Centric Design
+* Understanding User Requirements
+* Target Audience Analysis
+* User Experience (UX) Design
+* Usability and Accessibility
+* User Feedback and Testing
+
+10. Sitemap
+-----------
+* Definition and Purpose of Sitemap
+* Types of Sitemaps (XML and HTML)
+* Website Structure and Hierarchy
+* Creating a Sitemap
+* Importance of Sitemap in Website Navigation and SEO
+
+11. Planning and Publishing a Website
+-------------------------------------
+* Website Planning Process
+* Defining Website Objectives
+* Requirement Analysis
+* Domain Name and Web Hosting
+* Website Development and Testing
+* Website Deployment
+* Website Publishing and Maintenance
+
+12. Designing Effective Navigation
+----------------------------------
+* Meaning and Importance of Website Navigation
+* Types of Navigation Menus
+* Navigation Bar Design
+* Breadcrumb Navigation
+* Internal Navigation Links
+* Navigation Structure and Hierarchy
+* User-Friendly Navigation
+* Best Practices for Effective Navigation

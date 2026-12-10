@@ -1,0 +1,103 @@
+UNIT-II: Clustering in Machine Learning
+Topic-wise List
+
+1. Introduction to Clustering
+   * Meaning and Definition of Clustering
+   * Need and Importance of Clustering
+   * Working of Clustering
+   * Characteristics of Clustering
+   * Advantages and Disadvantages of Clustering
+
+2. Types of Clustering Methods
+   * Partitioning Clustering
+   * Distribution Model-Based Clustering
+   * Hierarchical Clustering
+   * Fuzzy Clustering
+   * Comparison of Different Clustering Methods
+
+3. Partitioning Clustering
+   * Introduction to Partitioning Clustering
+   * K-Means Clustering Algorithm
+   * K-Medoids Clustering Algorithm
+   * Working of Partitioning Clustering
+   * Advantages and Disadvantages
+
+4. Distribution Model-Based Clustering
+   * Introduction to Distribution Model-Based Clustering
+   * Working of Distribution-Based Clustering
+   * Probability Distribution
+   * Gaussian Distribution
+   * Applications of Distribution-Based Clustering
+
+5. Hierarchical Clustering
+   * Introduction to Hierarchical Clustering
+   * Agglomerative Clustering
+   * Divisive Clustering
+   * Dendrogram
+   * Linkage Methods
+   * Advantages and Disadvantages
+
+6. Fuzzy Clustering
+   * Introduction to Fuzzy Clustering
+   * Fuzzy C-Means Algorithm
+   * Membership Function
+   * Working of Fuzzy Clustering
+   * Advantages and Disadvantages
+
+7. BIRCH Algorithm
+   * Introduction to BIRCH Algorithm
+   * Features of BIRCH Algorithm
+   * Clustering Feature (CF)
+   * CF Tree
+   * Working of BIRCH Algorithm
+   * Advantages and Disadvantages
+   * Applications of BIRCH Algorithm
+
+8. CURE Algorithm
+   * Introduction to CURE Algorithm
+   * Features of CURE Algorithm
+   * Representative Points
+   * Shrinking of Representative Points
+   * Working of CURE Algorithm
+   * Advantages and Disadvantages
+   * Applications of CURE Algorithm
+
+9. Gaussian Mixture Models (GMM)
+   * Introduction to Gaussian Mixture Models
+   * Meaning and Definition of GMM
+   * Gaussian Distribution
+   * Components of GMM
+   * Working of GMM
+   * Applications of GMM
+   * Advantages and Disadvantages
+
+10. Expectation Maximization (EM) Algorithm
+   * Introduction to Expectation Maximization
+   * Meaning and Definition of EM Algorithm
+   * Expectation (E) Step
+   * Maximization (M) Step
+   * Working of EM Algorithm
+   * EM Algorithm in Gaussian Mixture Models
+   * Advantages and Disadvantages
+
+11. Parameter Estimation
+   * Introduction to Parameter Estimation
+   * Meaning of Parameter Estimation
+   * Types of Parameter Estimation
+   * Maximum Likelihood Estimation (MLE)
+   * Maximum A Posteriori Estimation (MAP)
+   * Working of MLE
+   * Working of MAP
+   * Difference Between MLE and MAP
+   * Applications of Parameter Estimation
+
+12. Applications of Clustering
+   * Customer Segmentation
+   * Image Segmentation
+   * Document Clustering
+   * Market Research
+   * Medical and Healthcare Analysis
+   * Social Network Analysis
+   * Anomaly Detection
+   * Recommendation Systems
+   * Pattern Recognition

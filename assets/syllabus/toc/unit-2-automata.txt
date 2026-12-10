@@ -1,0 +1,87 @@
+UNIT-II: Types of Finite Automata
+Topic-wise List
+
+1. Deterministic Finite Automata (DFA)
+   * Definition and Characteristics of DFA
+   * Components of DFA
+   * Transition Function
+   * Transition Diagram and Transition Table
+   * Language Acceptance by DFA
+   * Construction of DFA
+   * Examples and Problems
+
+2. Non-Deterministic Finite Automata (NDFA/NFA)
+   * Definition and Characteristics of NDFA
+   * Components of NDFA
+   * Transition Function
+   * Transition Diagram and Transition Table
+   * Difference Between DFA and NDFA
+   * Language Acceptance by NDFA
+   * Construction of NDFA
+   * Examples and Problems
+
+3. Conversion of NDFA to DFA
+   * Need for Conversion
+   * Subset Construction Method
+   * Steps for NDFA to DFA Conversion
+   * Formation of DFA States
+   * Transition Table Construction
+   * Handling of Dead States
+   * Examples and Problems
+
+4. Minimization of Finite Automata
+   * Meaning and Need for Automata Minimization
+   * Equivalent and Distinguishable States
+   * Unreachable States
+   * Removal of Unreachable States
+   * Partition Method
+   * Table Filling Method
+   * Steps for DFA Minimization
+   * Examples and Problems
+
+5. Regular Expressions
+   * Definition and Meaning of Regular Expressions
+   * Basic Symbols and Operators
+   * Union Operator (+)
+   * Concatenation Operator
+   * Kleene Star (*)
+   * Positive Closure (+)
+   * Precedence of Regular Expression Operators
+   * Algebraic Laws of Regular Expressions
+   * Regular Expression Representation of Languages
+   * Conversion of Regular Expression to Finite Automata
+
+6. Applications of Regular Expressions
+   * Pattern Matching
+   * Text Searching and Validation
+   * Lexical Analysis in Compiler Design
+   * Input Validation
+   * String Processing
+   * Data Extraction
+
+7. Arden's Theorem
+   * Statement of Arden's Theorem
+   * Conditions for Applying Arden's Theorem
+   * Algebraic Solution of Regular Expressions
+   * Solving Language Equations
+   * Finding Regular Expressions from Finite Automata
+   * Examples and Problems
+
+8. Operations on Languages
+   * Union of Languages
+   * Intersection of Languages
+   * Concatenation of Languages
+   * Kleene Closure
+   * Positive Closure
+   * Properties of Language Operations
+   * Examples and Problems
+
+9. Two-Way Finite Automata (2-Way DFA)
+   * Introduction to Two-Way DFA
+   * Definition and Components
+   * Working of Two-Way DFA
+   * Read-Only Input Tape
+   * Left and Right Head Movement
+   * Transition Function
+   * Difference Between One-Way DFA and Two-Way DFA
+   * Applications and Examples

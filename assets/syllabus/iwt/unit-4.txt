@@ -1,0 +1,204 @@
+UNIT-IV: XML and PHP
+Topic-wise List
+==========================================
+
+1. Introduction to XML
+----------------------
+* Meaning and Introduction to XML
+* History and Features of XML
+* Uses and Applications of XML
+* Advantages of XML
+* Difference Between XML and HTML
+* Simple XML Document Creation
+* XML Document Structure
+
+2. Key Components of XML
+------------------------
+* XML Declaration
+* Elements and Tags
+* Attributes
+* XML Elements and Attributes
+* Root Element
+* XML Comments
+* XML Namespaces
+* Well-Formed XML Documents
+* Valid XML Documents
+
+3. Document Type Definition (DTD)
+---------------------------------
+* Introduction to DTD
+* Need and Importance of DTD
+* Internal DTD
+* External DTD
+* DTD Elements
+* DTD Attributes
+* DTD Entities
+* Advantages and Limitations of DTD
+
+4. XML Schema
+-------------
+* Introduction to XML Schema (XSD)
+* Need and Importance of XML Schema
+* Simple and Complex Types
+* Data Types in XML Schema
+* Elements and Attributes in XSD
+* XML Schema Validation
+* Difference Between DTD and XML Schema
+
+5. Using XML with Applications
+------------------------------
+* XML Data Storage and Exchange
+* XML with Web Applications
+* XML with Databases
+* XML Data Parsing
+* DOM Parser
+* SAX Parser
+* Applications of XML
+
+6. Transforming XML Using XSL and XSLT
+--------------------------------------
+* Introduction to XSL
+* Introduction to XSLT
+* Need for XML Transformation
+* XSLT Stylesheets
+* XSLT Templates
+* XPath Expressions
+* XSLT Elements and Attributes
+* Transforming XML into HTML
+* Difference Between XSL and XSLT
+
+7. Introduction to PHP
+----------------------
+* Meaning and Introduction to PHP
+* Features and Advantages of PHP
+* Working of PHP
+* PHP Server-Side Scripting
+* PHP Installation and Environment
+* PHP Basic Syntax
+* PHP Tags
+* Variables and Constants
+* Data Types
+* Operators and Expressions
+* Comments in PHP
+
+8. Decision Making in PHP
+-------------------------
+* if Statement
+* if-else Statement
+* else-if Ladder
+* Nested if Statements
+* switch Statement
+* Conditional (Ternary) Operator
+* Examples and Programs
+
+9. Looping in PHP
+-----------------
+* for Loop
+* while Loop
+* do-while Loop
+* foreach Loop
+* Nested Loops
+* Break and Continue Statements
+* Examples and Programs
+
+10. PHP and HTML
+----------------
+* Embedding PHP in HTML
+* Embedding HTML in PHP
+* PHP Tags in HTML Documents
+* Displaying Dynamic Content
+* PHP with HTML Forms
+* Examples and Programs
+
+11. Arrays in PHP
+-----------------
+* Introduction to Arrays
+* Indexed Arrays
+* Associative Arrays
+* Multidimensional Arrays
+* Array Creation and Accessing Elements
+* Array Functions
+* Sorting and Traversing Arrays
+
+12. Functions in PHP
+--------------------
+* Introduction to Functions
+* Built-in Functions
+* User-Defined Functions
+* Function Declaration and Calling
+* Function Arguments and Parameters
+* Return Values
+* Default Arguments
+* Pass by Value and Pass by Reference
+* Variable Scope
+* Recursive Functions
+
+13. Browser Control and Detection
+---------------------------------
+* Introduction to Browser Detection
+* HTTP User-Agent
+* Detecting Browser Information
+* Detecting Browser Type and Version
+* Browser-Based Content Control
+* PHP Server Variables
+
+14. Strings in PHP
+------------------
+* Introduction to Strings
+* Creating and Accessing Strings
+* String Length
+* String Concatenation
+* String Comparison
+* String Searching and Replacing
+* String Manipulation Functions
+* Formatting Strings
+
+15. Form Processing in PHP
+--------------------------
+* Introduction to Form Processing
+* HTML Forms with PHP
+* GET and POST Methods
+* Accessing Form Data
+* Validating Form Inputs
+* Sanitizing User Inputs
+* Handling Form Submission
+* Form Validation Examples
+
+16. File Handling in PHP
+------------------------
+* Introduction to File Handling
+* Opening and Closing Files
+* Reading Files
+* Writing to Files
+* Appending Data to Files
+* File Uploading
+* File Downloading
+* File Permissions
+* File Handling Functions
+
+17. Advanced PHP: Cookies and Sessions
+--------------------------------------
+* Introduction to Cookies
+* Creating and Accessing Cookies
+* Setting Cookie Expiry
+* Deleting Cookies
+* Introduction to Sessions
+* Starting and Managing Sessions
+* Session Variables
+* Destroying Sessions
+* Difference Between Cookies and Sessions
+
+18. Object-Oriented Programming (OOP) with PHP
+----------------------------------------------
+* Introduction to OOP in PHP
+* Classes and Objects
+* Properties and Methods
+* Constructors and Destructors
+* Access Modifiers (Public, Private and Protected)
+* Inheritance
+* Encapsulation
+* Polymorphism
+* Abstraction
+* Interfaces and Traits
+* Static Properties and Methods
+* Method Overloading and Overriding

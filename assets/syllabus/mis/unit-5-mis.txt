@@ -1,0 +1,98 @@
+UNIT-V: Evaluation, Maintenance and Security of MIS
+Topic-wise List
+
+1. Evaluation of Management Information Systems (MIS)
+   * Meaning and Objectives of MIS Evaluation
+   * Need and Importance of MIS Evaluation
+   * Criteria for Evaluating MIS
+   * Methods and Techniques of MIS Evaluation
+   * Performance Evaluation of MIS
+   * Cost-Benefit Analysis
+   * Effectiveness and Efficiency of MIS
+
+2. Maintenance of MIS
+   * Meaning and Need for MIS Maintenance
+   * Types of System Maintenance (Corrective, Adaptive, Perfective, Preventive)
+   * MIS Maintenance Process
+   * System Updates and Upgrades
+   * Challenges in MIS Maintenance
+
+3. Protecting Information Systems
+   * Meaning and Importance of Information System Security
+   * Objectives of Information Security
+   * Confidentiality, Integrity and Availability (CIA Triad)
+   * Security Requirements of Information Systems
+
+4. Security Challenges in E-Enterprises
+   * Meaning of E-Enterprise Security
+   * Common Security Challenges
+   * Data Privacy and Protection
+   * Network Security Issues
+   * Online Transaction Security
+   * Security Risks in Cloud-Based Systems
+
+5. Security Threats and Vulnerabilities
+   * Meaning of Security Threats
+   * Types of Security Threats
+   * Malware, Viruses, Worms and Trojan Horses
+   * Phishing and Social Engineering
+   * Hacking and Unauthorized Access
+   * Insider Threats
+   * Meaning of System Vulnerability
+   * Types and Causes of Vulnerabilities
+
+6. Security Safeguards
+   * Meaning and Importance of Security Safeguards
+   * Physical Security Controls
+   * Technical and Administrative Safeguards
+   * Authentication and Authorization
+   * Password Protection and Multi-Factor Authentication
+   * Data Encryption
+   * Firewalls and Antivirus Software
+   * Backup and Access Control
+
+7. Controlling Security Threats and Vulnerabilities
+   * Security Risk Assessment
+   * Threat Identification and Analysis
+   * Vulnerability Assessment
+   * Security Policies and Procedures
+   * Intrusion Detection and Prevention
+   * Security Auditing and Monitoring
+   * User Awareness and Training
+   * Incident Response and Management
+
+8. Technologies for Information System Control
+   * Access Control Technologies
+   * Biometric Authentication
+   * Encryption Technologies
+   * Firewall Technologies
+   * Intrusion Detection System (IDS)
+   * Intrusion Prevention System (IPS)
+   * Antivirus and Anti-Malware Tools
+   * Data Loss Prevention (DLP)
+   * Security Information and Event Management (SIEM)
+
+9. Disaster Recovery Plans (DRP)
+   * Meaning and Objectives of Disaster Recovery Planning
+   * Types of Disasters
+   * Need and Importance of DRP
+   * Components of a Disaster Recovery Plan
+   * Disaster Recovery Strategies
+   * Data Backup and Recovery
+   * Business Continuity Planning (BCP)
+   * Recovery Time Objective (RTO)
+   * Recovery Point Objective (RPO)
+   * Testing and Maintenance of DRP
+
+10. Emerging Trends and Technologies in MIS
+   * Artificial Intelligence (AI) in MIS
+   * Machine Learning and Predictive Analytics
+   * Big Data Analytics
+   * Cloud Computing
+   * Internet of Things (IoT)
+   * Blockchain Technology
+   * Business Intelligence (BI)
+   * Robotic Process Automation (RPA)
+   * Mobile Information Systems
+   * Cybersecurity and Advanced Security Technologies
+   * Digital Transformation and Automation

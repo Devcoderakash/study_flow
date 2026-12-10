@@ -1,0 +1,120 @@
+UNIT-I: Management Information System (MIS)
+Topic-wise List
+
+1. Basic Concepts of MIS
+   * Meaning and Definition of MIS
+   * Basic Concepts of Management Information System
+   * Characteristics of MIS
+   * Objectives of MIS
+   * Components of MIS
+   * Functions of MIS
+
+2. Data vs Information
+   * Meaning and Definition of Data
+   * Meaning and Definition of Information
+   * Characteristics of Data
+   * Characteristics of Information
+   * Difference Between Data and Information
+   * Data Processing Cycle
+   * Types of Information
+
+3. Organization Structures
+   * Meaning and Definition of Organization Structure
+   * Types of Organization Structures
+   * Hierarchical Structure
+   * Functional Structure
+   * Divisional Structure
+   * Matrix Structure
+   * Flat Organization Structure
+   * Role of Organization Structure in MIS
+
+4. Business Process
+   * Meaning and Definition of Business Process
+   * Characteristics of Business Process
+   * Types of Business Processes
+   * Operational Processes
+   * Management Processes
+   * Supporting Processes
+   * Business Process Cycle
+   * Role of MIS in Business Processes
+
+5. Role of MIS
+   * Role of MIS in an Organization
+   * MIS as a Support to Management
+   * Role of MIS in Decision Making
+   * Role of MIS in Planning
+   * Role of MIS in Controlling
+   * Role of MIS in Coordination
+   * Role of MIS in Business Operations
+
+6. Importance of MIS
+   * Need and Importance of MIS
+   * Importance of MIS in Business Organizations
+   * Importance of MIS in Management
+   * Importance of MIS in Decision Making
+   * Importance of MIS in Organizational Growth
+
+7. Scope, Impact and Advantages of MIS
+   * Scope of MIS
+   * Impact of MIS on Organizations
+   * Impact of MIS on Business Operations
+   * Advantages of MIS
+   * Limitations of MIS
+   * Applications of MIS
+
+8. MIS: A Support to Management
+   * MIS as a Support to Top-Level Management
+   * MIS as a Support to Middle-Level Management
+   * MIS as a Support to Lower-Level Management
+   * MIS and Strategic Planning
+   * MIS and Tactical Planning
+   * MIS and Operational Planning
+   * MIS in Decision Making
+   * MIS in Managerial Functions
+
+9. Structure and Architecture of MIS
+   * Introduction to MIS Architecture
+   * Structure of MIS
+   * Components of MIS Architecture
+   * Hardware
+   * Software
+   * Database
+   * Network
+   * People
+   * Procedures
+   * Input, Processing and Output
+   * Centralized MIS
+   * Decentralized MIS
+   * Integrated MIS
+
+10. Classification of MIS Based on Information Characteristics
+   * Introduction to Classification of MIS
+   * Strategic Information System
+   * Tactical Information System
+   * Operational Information System
+   * Transaction Processing System (TPS)
+   * Decision Support System (DSS)
+   * Executive Information System (EIS)
+   * Management Reporting System (MRS)
+
+11. Classification of MIS Based on Applications
+   * Introduction to Application-Based Classification
+   * Transaction Processing System (TPS)
+   * Management Information System (MIS)
+   * Decision Support System (DSS)
+   * Executive Support System (ESS)
+   * Office Automation System (OAS)
+   * Knowledge Management System (KMS)
+   * Expert System (ES)
+
+12. Classification of MIS Based on Business Functions
+   * Introduction to Functional Classification of MIS
+   * Marketing Information System
+   * Financial Information System
+   * Accounting Information System
+   * Human Resource Information System (HRIS)
+   * Production Information System
+   * Inventory Management Information System
+   * Sales Information System
+   * Purchase Information System
+   * Research and Development Information System
