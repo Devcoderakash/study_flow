@@ -28,7 +28,10 @@ class SubjectScreen extends StatelessWidget {
     final token = subject.token;
 
     return Scaffold(
-      body: CustomScrollView(
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 940),
+          child: CustomScrollView(
         slivers: [
           SliverAppBar(
             pinned: true,
@@ -129,6 +132,8 @@ class SubjectScreen extends StatelessWidget {
             ),
           ),
         ],
+          ),
+        ),
       ),
     );
   }
